@@ -19,14 +19,26 @@ Every 2 prompts you send to Claude Code, you take a shot of tequila. That's it. 
 
 ## Install
 
+**Option 1 — Clone and copy**
 ```bash
-# Global install (works in all projects)
+git clone https://github.com/raulduha/prompt-shot.git
 mkdir -p ~/.claude/skills/prompt-shot
-cp SKILL.md ~/.claude/skills/prompt-shot/
+cp prompt-shot/SKILL.md ~/.claude/skills/prompt-shot/
+```
 
-# Or project-only install
+**Option 2 — One-liner (no cloning)**
+```bash
+mkdir -p ~/.claude/skills/prompt-shot
+curl -o ~/.claude/skills/prompt-shot/SKILL.md \
+  https://raw.githubusercontent.com/raulduha/prompt-shot/main/SKILL.md
+```
+
+**Option 3 — Project-only (only active in one folder)**
+```bash
+cd your-project
 mkdir -p .claude/skills/prompt-shot
-cp SKILL.md .claude/skills/prompt-shot/
+curl -o .claude/skills/prompt-shot/SKILL.md \
+  https://raw.githubusercontent.com/raulduha/prompt-shot/main/SKILL.md
 ```
 
 Then just open Claude Code and start chatting. No special invocation needed — it activates automatically on every turn.
