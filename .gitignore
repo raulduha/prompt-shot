@@ -1,0 +1,9 @@
+# Prompt-Shot counter files (generated at runtime in target projects)
+.prompt-shot-counter
+.prompt-shot-paused
+.prompt-shot-mode
+.prompt-shot-gitignore-warned
+
+# OS
+.DS_Store
+Thumbs.db
